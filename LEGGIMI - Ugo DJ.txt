@@ -1,0 +1,65 @@
+UGO DJ 🎧  -  il disc jockey delle tue feste
+==================================================
+
+Ugo DJ mette LA TUA musica e le TUE basi karaoke, con bottoni grandi e facili.
+Funziona DA SOLO sul computer: NON serve internet, NON usa YouTube.
+La musica la metti tu: Ugo suona i file che hai gia' sul computer.
+Gira su WINDOWS, MAC e LINUX.
+
+
+PRIMA VOLTA (una sola volta)
+----------------------------
+1. Copia tutta la cartella "Ugo DJ" sul computer (per esempio sul Desktop).
+2. Installa Python 3 (gratis), se non ce l'hai:
+   - WINDOWS: https://www.python.org/downloads/  (metti la spunta "Add Python to PATH")
+   - MAC:     https://www.python.org/downloads/
+   - LINUX:   sudo apt install python3 python3-tk python3-pip
+3. Avvia l'installazione di Ugo:
+   - WINDOWS: doppio clic su "INSTALLA UGO DJ.bat"
+   - MAC/LINUX: doppio clic su "INSTALLA UGO DJ (Mac-Linux).command"
+     (su Mac, se non parte: tasto destro > Apri. Su Linux puo' servire: chmod +x *.command)
+4. (Windows) Sul Desktop compare l'icona "Ugo DJ".
+
+
+COME SI AVVIA
+-------------
+- WINDOWS: doppio clic su "Ugo DJ" (o "AVVIA UGO DJ.bat").
+- MAC/LINUX: doppio clic su "AVVIA UGO DJ (Mac-Linux).command".
+
+
+COME SI USA
+-----------
+- Bottoni grandi: Natale, Capodanno, Cenone, Balli, La mia musica, Karaoke.
+- "Festa MIXATA": le canzoni sfumano una nell'altra, come un vero DJ.
+- Scrivi una canzone o un cantante nella casella e premi "Metti questa".
+- Pausa (anche con la barra spaziatrice), Avanti, Stop, Volume.
+- "Conto alla rovescia di Capodanno": a mezzanotte abbassa la musica, conta e dice Buon anno.
+
+
+DOVE METTERE LA TUA MUSICA
+--------------------------
+Ugo cerca da solo nella cartella Musica del computer (anche iTunes).
+Se la tieni altrove, apri "cartella_musica.txt" (dentro Ugo) e scrivi il percorso (una per riga).
+
+FESTE SU MISURA (consigliato):
+Dentro la tua cartella Musica crea sottocartelle con questi nomi e metti le canzoni giuste:
+   Natale  -  Capodanno  -  Cenone  -  Balli  -  Relax
+Cosi' ogni bottone fa partire proprio quelle canzoni. Se non le crei, il bottone mette tutta la tua musica.
+NOTA: i vecchi acquisti iTunes protetti (file .m4p) non si possono suonare: Ugo li salta.
+
+
+KARAOKE
+-------
+- Metti le tue basi nella cartella "basi_karaoke" dentro Ugo (o in "song"/"Karaoke" sul Desktop).
+- Basi con le PAROLE a schermo = file .kar o .mid. Su Windows con "vanBasco" (gratis, vanbasco.com);
+  su Mac/Linux si aprono col lettore predefinito.
+- Basi SOLO MUSICA = .mp3/.m4a: Ugo le suona e tu canti.
+- Scrivi il titolo e premi "Karaoke". "Che basi ho" ti mostra quelle che hai.
+
+
+IMPORTANTE (musica e diritti)
+-----------------------------
+Ugo DJ e' solo il PROGRAMMA: la musica e le basi karaoke NON sono incluse, le metti tu.
+Usa musica di cui hai il diritto (la tua, acquistata, o senza diritti d'autore).
+
+Buone feste! 🎉

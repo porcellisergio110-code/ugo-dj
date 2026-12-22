@@ -1,0 +1,4 @@
+# Scrivi qui la cartella dove tieni la TUA musica (una per riga), se non e' nella cartella Musica.
+# Esempio (togli il # davanti e metti il tuo percorso):
+# D:\La mia musica
+# C:\Users\TuoNome\Music

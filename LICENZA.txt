@@ -1,0 +1,20 @@
+LICENZA D'USO - UGO DJ
+======================
+
+Grazie per aver scelto Ugo DJ!
+
+1. Con l'acquisto (o il download) ricevi una licenza per USARE il programma Ugo DJ
+   sui tuoi computer, per uso personale e per le tue feste.
+
+2. Ugo DJ e' SOLO il programma. NON contiene musica ne' basi karaoke:
+   quei file li aggiungi tu e devi avere il diritto di usarli.
+
+3. Non e' consentito rivendere, ripubblicare o spacciare per tuo il programma Ugo DJ.
+
+4. Il programma e' fornito "cosi' com'e'", senza garanzie. L'autore non e' responsabile
+   per eventuali danni derivanti dall'uso.
+
+5. Ugo DJ usa programmi liberi di terze parti (Python, pygame, FFmpeg, edge-tts),
+   ognuno con la propria licenza.
+
+Per uso personale e feste. Divertiti con rispetto per il lavoro degli altri. 🎧
